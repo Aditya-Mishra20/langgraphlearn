@@ -10,6 +10,7 @@ dependencies = [
     "ipykernel>=7.4.0",
     "langchain>=1.5.2",
     "langchain-google-genai>=4.5.3",
+    "langchain-openai>=1.8.5",
     "langgraph>=1.2.24",
     "langgraph-cli[inmem]>=0.4.44",
     "langsmith>=0.16.0",
